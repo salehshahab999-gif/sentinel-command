@@ -40,6 +40,10 @@ Five consecutive groups have now been manually inspected against all ten scienti
 
 The reports distinguish material absent from a draft from properties that are scientifically unknown. They do not certify completeness and do not assign an unsupported project-wide percentage.
 
+### Current pause point: Batch 06 (elements 51–60)
+
+The ten element files 051–060 have been fetched and read. The manual report has not yet been written, source checks are incomplete, and no edits have been made to those ten files. Exact resumption notes and initial verification flags are saved in `editorial/SESSION-CHECKPOINT-2026-12-13.md`.
+
 ### Verified corrections made in existing monographs
 
 - Potassium (019): removed a template sentence incorrectly treating potassium as a transition metal; replaced it with alkali-metal/+1 chemistry.
@@ -55,7 +59,7 @@ The reports distinguish material absent from a draft from properties that are sc
 
 ## Current next-work sequence
 
-1. Continue manual gap review with elements 51–60, using the same ten-domain rubric.
+1. Resume the already-started inspection of elements 51–60: the ten files have been read, but the Batch 06 report and any source-supported corrections are still pending. See `editorial/SESSION-CHECKPOINT-2026-12-13.md`.
 2. Expand the authoritative/primary source map for batches, prioritizing ENSDF/NuDat, current NIST ASD, property-specific physical/thermodynamic sources, and national occupational-health authorities.
 3. Start claim-level content expansion in existing monographs, beginning with high-confidence, source-traceable fields. Do not add uncited numerical tables merely to make chapters longer.
 4. Normalize data labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version and access date.
