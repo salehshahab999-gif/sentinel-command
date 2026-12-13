@@ -44,7 +44,6 @@ The listed ground-state term and first ionization energy are selected atomic ref
 - **REFERENCE COMPILATION:** NIST periodic-table atomic configurations, ground terms, and first ionization energies.
 - **SECONDARY REFERENCE:** RSC physical-property fact boxes and element summaries.
 - **PENDING:** Full NIST ASD line/level extraction; ENSDF decay-scheme audit; critical thermodynamic functions; phase diagrams; crystallographic parameters; mechanical, electrical, thermal, and corrosion data; and primary-literature DOI review.
-- **SPECIAL NOTE:** The CIAAW 2024 revision of zirconium's standard atomic weight is 91.222(3). Older tables may still show 91.224; the older figure must not be silently substituted for the current recommendation.
 
 ## 9. References and data provenance
 - CIAAW, Standard Atomic Weights 2024: https://ciaaw.org/atomic-weights.htm (accessed 2026-11-18).
