@@ -12,7 +12,7 @@
 **Physical state at approximately 298 K and 1 bar:** Solid [4]
 
 ## 1. Atomic and periodic context
-Nickel is a fourth-period d-block element. Its ground-state electron configuration is [Ar] 3d⁸ 4s². Chemical behaviour cannot be inferred from the configuration alone: nickel commonly exhibits +2 oxidation state chemistry, while +3 and other states occur in selected compounds; ligand identity, coordination geometry, phase, and redox conditions influence its properties.
+Nickel is a fourth-period d-block element. Its ground-state electron configuration is [Ar] 3d⁸ 4s². Chemical behaviour cannot be inferred from the configuration alone: nickel commonly exhibits +2 oxidation state chemistry, while +3 and other states occur in selected compounds; ligand identity, coordination geometry, phase, and redox conditions influence its properties [4].
 
 ## 2. Isotopic and nuclear context
 Naturally occurring nickel has five stable isotopes: ⁵⁸Ni, ⁶⁰Ni, ⁶¹Ni, ⁶²Ni, and ⁶⁴Ni. ⁵⁸Ni is the most abundant. The standard atomic weight reflects the isotope-weighted composition of normal terrestrial materials and should not be confused with the mass number of the most abundant isotope.
