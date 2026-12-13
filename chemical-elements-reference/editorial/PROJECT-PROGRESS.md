@@ -26,7 +26,7 @@ Added and verified the structural inventory generator:
 
 The generator scans 118 files and emits 1,180 rows (118 elements × 10 domains). It records keyword evidence and document-level gap language. It is a navigation aid only: keyword matches do not establish that a domain is correct, complete, or scientifically sourced.
 
-The initial generation step succeeded. A later Actions run generated the CSV but its commit/push step failed because the remote branch had advanced after checkout (Git rejected the non-fast-forward push). The workflow is being hardened with serialized runs and a rebase-before-push step; the failure was not in the Python inventory generator.
+The initial generation step succeeded. A later Actions run generated the CSV but its commit/push step failed because the remote branch had advanced after checkout (Git rejected the non-fast-forward push). The workflow was updated with serialized runs and a rebase-before-push step. The subsequent verification run completed successfully, including the inventory commit/push step: https://github.com/salehshahab999-gif/sentinel-command/actions/runs/49044808576.
 
 ### Phase II manual gap review: Batch 01
 
@@ -40,9 +40,24 @@ Key findings:
 - Major shared gaps include nuclide-by-nuclide evaluated nuclear data, electron affinities and broader spectroscopy, physical/thermodynamic properties with conditions, systematic bonding and compound chemistry, materials/crystal data, specialist safety information, and claim-level references.
 - The review distinguishes "not documented in the draft" from scientifically "unknown". No completeness claim or project-wide percentage is inferred.
 
+
+### Phase II manual gap review: Batch 02
+
+Manually inspected the existing monographs for elements 11–20 and recorded domain-level and element-specific findings in:
+
+- `editorial/PHASE-II-BATCH-02-GAP-REVIEW.md`
+
+Two content corrections and one nuclear-data correction were committed in the existing monographs:
+
+- Potassium (019): removed a template sentence incorrectly describing its chemistry as transition-metal/ligand-field chemistry; replaced it with alkali-metal/+1 chemistry.
+- Calcium (020): removed the same incorrect transition-metal template sentence; replaced it with alkaline-earth/+2 chemistry.
+- Calcium-48: corrected its isotope-table status. ENSDF documents observed two-neutrino double-beta decay to the ground state of titanium-48, with an adopted half-life of 5.6 × 10¹⁹ years (+1.4/−1.1 × 10¹⁹ years). CIAAW isotope fractions are not themselves a nuclear-stability evaluation.
+
+The remaining nine elements in this batch were inspected for content and domain gaps; no unverified numerical additions were made.
+
 ## Current next-work sequence
 
-1. Continue manual gap review with elements 11–20, using the same ten-domain rubric.
+1. Continue manual gap review with elements 21–30, using the same ten-domain rubric.
 2. Expand the authoritative/primary source map for batches, prioritizing ENSDF/NuDat, current NIST ASD, property-specific physical/thermodynamic sources, and national occupational-health authorities.
 3. Start claim-level content expansion in existing monographs, beginning with high-confidence, source-traceable fields. Do not add uncited numerical tables merely to make chapters longer.
 4. Normalize data labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version and access date.
