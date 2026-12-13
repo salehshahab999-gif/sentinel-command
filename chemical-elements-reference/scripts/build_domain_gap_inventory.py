@@ -35,19 +35,19 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["element_file", "domain", "keyword_evidence", "domain_gap_language", "matched_terms", "note"])
+        writer.writerow(["element_file", "domain", "keyword_evidence", "document_level_gap_language", "matched_terms", "note"])
         for path in files:
             text = path.read_text(encoding="utf-8")
+            gap_hits = sorted(set(m.group(0) for m in GAP_WORDS.finditer(text)))
             for domain, pattern in DOMAINS:
                 hits = sorted(set(re.findall(pattern, text, flags=re.IGNORECASE)))
-                gap_hits = sorted(set(m.group(0) for m in GAP_WORDS.finditer(text)))
                 writer.writerow([
                     path.name,
                     domain,
                     "TEXT_FOUND" if hits else "NOT_DETECTED",
                     "GAP_LANGUAGE_PRESENT" if gap_hits else "NO_GAP_PHRASE_DETECTED",
                     "; ".join(hits),
-                    "Structural scan only; human/source review required."
+                    "Structural keyword scan only; no scientific correctness/completeness claim. Manual review required."
                 ])
     print(f"Scanned {len(files)} element drafts; wrote {OUT.relative_to(ROOT)}")
     print("WARNING: keyword matches do not establish correctness or completeness.")
