@@ -14,28 +14,41 @@
 - PDF generation code and its GitHub Actions workflow already exist. A generated preview is not the final scientific edition.
 - Comprehensive final audit remains deferred until the manuscript and final PDF are ready.
 
-## Current task completed
+## Completed work
 
-A structural inventory generator and GitHub Actions workflow have been added:
+### Structural coverage inventory
+
+Added and verified the structural inventory generator:
 
 - `scripts/build_domain_gap_inventory.py`
 - `.github/workflows/chemical-elements-domain-inventory.yml`
 - Output: `editorial/DOMAIN-GAP-INVENTORY.csv`
 
-The first successful run scanned 118 files and generated 1,180 rows (118 elements × 10 domains). The inventory records keyword evidence and document-level gap language. It is a navigation aid only: keyword matches do not establish that a domain is correct, complete, or scientifically sourced.
+The generator scans 118 files and emits 1,180 rows (118 elements × 10 domains). It records keyword evidence and document-level gap language. It is a navigation aid only: keyword matches do not establish that a domain is correct, complete, or scientifically sourced.
 
-Workflow run: https://github.com/salehshahab999-gif/sentinel-command/actions/runs/49044325196
+The initial generation step succeeded. A later Actions run generated the CSV but its commit/push step failed because the remote branch had advanced after checkout (Git rejected the non-fast-forward push). The workflow is being hardened with serialized runs and a rebase-before-push step; the failure was not in the Python inventory generator.
 
-## Next work sequence
+### Phase II manual gap review: Batch 01
 
-1. Inspect the generated inventory and element drafts to identify real missing or shallow content, not just missing keywords.
-2. Build a human-readable per-element gap list against all ten required domains.
-3. Continue expanding existing drafts; do not rewrite from scratch or duplicate material.
-4. For every new or corrected scientific claim, use the appropriate authoritative source and preserve evidence labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version, and access date.
-5. Prioritize specialist source coverage: CIAAW for atomic weights/isotopic composition; NIST ASD for atomic spectra and ionization; ENSDF/NuDat for nuclear structure and decay; property-specific primary literature/evaluated handbooks for physical, thermodynamic, and materials data; authoritative toxicology/safety agencies for hazards.
-6. Integrate and normalize all 118 entries.
-7. Build and inspect the final PDF.
-8. Only then perform the comprehensive final audit and release review.
+Manually inspected the existing monographs for elements 1–10 against all ten scientific domains and recorded element-specific findings in:
+
+- `editorial/PHASE-II-BATCH-01-GAP-REVIEW.md`
+
+Key findings:
+- The limited Phase I baseline is present for elements 1–10: CIAAW 2024 standard atomic weights / representative stable-isotope compositions and NIST ASD 5.12 first ionization energies / ground-state terms.
+- The drafts remain concise overviews, not complete advanced monographs.
+- Major shared gaps include nuclide-by-nuclide evaluated nuclear data, electron affinities and broader spectroscopy, physical/thermodynamic properties with conditions, systematic bonding and compound chemistry, materials/crystal data, specialist safety information, and claim-level references.
+- The review distinguishes "not documented in the draft" from scientifically "unknown". No completeness claim or project-wide percentage is inferred.
+
+## Current next-work sequence
+
+1. Continue manual gap review with elements 11–20, using the same ten-domain rubric.
+2. Expand the authoritative/primary source map for batches, prioritizing ENSDF/NuDat, current NIST ASD, property-specific physical/thermodynamic sources, and national occupational-health authorities.
+3. Start claim-level content expansion in existing monographs, beginning with high-confidence, source-traceable fields. Do not add uncited numerical tables merely to make chapters longer.
+4. Normalize data labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version and access date.
+5. Integrate and normalize all 118 entries without rewriting completed material from scratch.
+6. Build and inspect the final PDF.
+7. Only then perform the comprehensive final audit and release review.
 
 ## Required ten domains
 
@@ -43,7 +56,7 @@ Workflow run: https://github.com/salehshahab999-gif/sentinel-command/actions/run
 2. Atomic structure, electron configuration, term symbols, quantum properties.
 3. Ionization energies, electron affinity, atomic spectroscopy.
 4. Nuclear structure, isotopes, decay modes, half-lives, evaluated nuclear data.
-5. Physical properties with conditions and phase.
+5. Physical properties with measurement conditions and phase.
 6. Thermodynamic properties and chemical reactivity.
 7. Bonding, compounds, oxidation states, coordination chemistry.
 8. Materials properties, crystal structures, applications.
@@ -57,3 +70,4 @@ Workflow run: https://github.com/salehshahab999-gif/sentinel-command/actions/run
 - Do not rerun or restart completed work unnecessarily.
 - Do not begin the comprehensive final audit before content integration and final PDF production.
 - Distinguish structural scanning from scientific review.
+- Preserve the existing monographs and expand them in place; do not rebuild completed content from scratch.
