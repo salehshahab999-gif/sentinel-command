@@ -55,9 +55,20 @@ Two content corrections and one nuclear-data correction were committed in the ex
 
 The remaining nine elements in this batch were inspected for content and domain gaps; no unverified numerical additions were made.
 
+
+### Phase II manual gap review: Batch 03
+
+Manually inspected the existing monographs for elements 21–30 and recorded element-specific findings in:
+
+- `editorial/PHASE-II-BATCH-03-GAP-REVIEW.md`
+
+Three copied zinc/group-12 template statements were found in the atomic-context paragraphs for cobalt (027), nickel (028) and copper (029). They were replaced with element-specific oxidation-state/coordination summaries and the existing RSC element-page citation was attached.
+
+The review also identified missing inline citation markers on some Fe–Zn standard atomic-weight headers, reliance on secondary RSC physical fact-box values in some expanded entries, and the need to keep ion-stage-specific spectroscopy sources tightly mapped to the claims they support.
+
 ## Current next-work sequence
 
-1. Continue manual gap review with elements 21–30, using the same ten-domain rubric.
+1. Continue manual gap review with elements 31–40, using the same ten-domain rubric.
 2. Expand the authoritative/primary source map for batches, prioritizing ENSDF/NuDat, current NIST ASD, property-specific physical/thermodynamic sources, and national occupational-health authorities.
 3. Start claim-level content expansion in existing monographs, beginning with high-confidence, source-traceable fields. Do not add uncited numerical tables merely to make chapters longer.
 4. Normalize data labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version and access date.
