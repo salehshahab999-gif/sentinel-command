@@ -66,9 +66,24 @@ Three copied zinc/group-12 template statements were found in the atomic-context 
 
 The review also identified missing inline citation markers on some Fe–Zn standard atomic-weight headers, reliance on secondary RSC physical fact-box values in some expanded entries, and the need to keep ion-stage-specific spectroscopy sources tightly mapped to the claims they support.
 
+
+### Phase II manual gap review: Batch 04
+
+Manually inspected the existing monographs for elements 31–40 and recorded the element-specific findings in:
+
+- `editorial/PHASE-II-BATCH-04-GAP-REVIEW.md`
+
+Three cross-element template remnants were corrected in the monographs:
+
+- Gallium (031): removed a caution copied from arsenic/selenium and replaced it with a gallium-specific materials/form distinction.
+- Germanium (032): removed the same unrelated arsenic/selenium caution and replaced it with a germanium form/speciation distinction.
+- Yttrium (039): removed an unrelated zirconium atomic-weight note copied into the yttrium file. The relevant zirconium note remains in element 040.
+
+The review also records the need to verify long-lived double-beta emitters (⁸²Se, ⁷⁸Kr, ⁸⁶Kr and ⁹⁶Zr) against direct current evaluated nuclear data, rather than relying on approximate prose.
+
 ## Current next-work sequence
 
-1. Continue manual gap review with elements 31–40, using the same ten-domain rubric.
+1. Continue manual gap review with elements 41–50, using the same ten-domain rubric.
 2. Expand the authoritative/primary source map for batches, prioritizing ENSDF/NuDat, current NIST ASD, property-specific physical/thermodynamic sources, and national occupational-health authorities.
 3. Start claim-level content expansion in existing monographs, beginning with high-confidence, source-traceable fields. Do not add uncited numerical tables merely to make chapters longer.
 4. Normalize data labels (MEASURED, EVALUATED, CALCULATED, ESTIMATED, UNKNOWN), uncertainty, conditions, DOI/stable URL, version and access date.
