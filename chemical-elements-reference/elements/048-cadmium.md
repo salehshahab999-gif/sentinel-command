@@ -14,7 +14,7 @@
 Cadmium has a filled 4d subshell and a 5s² valence configuration. The closed-shell ground state is ¹S₀. The configuration, term, and first ionization energy are listed in the NIST periodic-table compilation; a publication-grade spectral appendix must verify them against the current NIST ASD and capture uncertainties, level classifications, and transition data.
 
 ## 2. Nuclear properties and isotopic composition
-CIAAW gives standard atomic weight 112.414(4). Natural cadmium contains multiple stable isotopes with representative amount fractions: ¹⁰⁶Cd 0.01245(22), ¹⁰⁸Cd 0.00888(11), ¹¹⁰Cd 0.12470(61), ¹¹¹Cd 0.12795(12), ¹¹²Cd 0.24109(7), ¹¹³Cd 0.12227(7), ¹¹⁴Cd 0.28754(81), and ¹¹⁶Cd 0.07512(54). ¹¹³Cd is extremely long-lived and is conventionally included among naturally occurring isotopes; its decay data must be represented using the evaluated nuclear dataset rather than calling it strictly stable. Isotope-specific spins, metastable states, decay modes, and half-lives require ENSDF/NNDC verification.
+CIAAW gives standard atomic weight 112.414(4). Natural cadmium contains eight nuclides in the CIAAW representative composition: ¹⁰⁶Cd 0.01245(22), ¹⁰⁸Cd 0.00888(11), ¹¹⁰Cd 0.12470(61), ¹¹¹Cd 0.12795(12), ¹¹²Cd 0.24109(7), ¹¹³Cd 0.12227(7), ¹¹⁴Cd 0.28754(81), and ¹¹⁶Cd 0.07512(54). These are naturally occurring isotopes, not a list in which every nuclide is strictly stable. The β⁻ decay of ¹¹³Cd has a measured half-life of (8.04 ± 0.05) × 10¹⁵ years [8]. ¹¹⁶Cd is also included among nuclides with experimentally observed double-beta decay transitions in the NNDC's latest evaluated double-beta dataset [9]. Isotope-specific spins, metastable states, decay branches, Q values, and half-life uncertainties require nuclide-specific ENSDF/NNDC records.
 
 ## 3. Physical and thermodynamic properties
 Cadmium is a solid metal at 20 °C and 1 bar and commonly adopts a hexagonal close-packed structure at ambient conditions. PubChem's periodic-table compilation lists a melting point of 594.22 K. That value is a compiled reference, not a full thermodynamic evaluation. Density, vapour pressure, heat capacity, thermal expansion, phase boundaries, and uncertainties should be added only with temperature and pressure specified and with traceable evaluated sources.
@@ -45,6 +45,8 @@ Cadmium was identified in 1817 by Friedrich Stromeyer during investigation of zi
 5. PubChem, [Periodic Table: Melting Point](https://pubchem.ncbi.nlm.nih.gov/ptable/melting-point/); accessed 2026-11-18.
 6. NNDC, [ENSDF archive](https://www.nndc.bnl.gov/ensdfarchivals/); isotope-specific evaluation required.
 7. IARC, [Cadmium and cadmium compounds](https://monographs.iarc.who.int/); monograph edition and exact classification entry to be pinned during toxicology audit.
+8. Belli, P. et al. (2007). “Investigation of β decay of ¹¹³Cd.” *Physical Review C*, 76, 064603. DOI: https://doi.org/10.1103/PhysRevC.76.064603. Reports the measured ¹¹³Cd β-decay half-life, (8.04 ± 0.05) × 10¹⁵ y.
+9. National Nuclear Data Center (NNDC). *Double-Beta Decay Nuclear Data*, latest evaluated values dated 2025; includes experimentally observed transitions for ¹¹⁶Cd. https://www.nndc.bnl.gov/bbdecay/ (accessed 2026-12-13).
 
 ---
 *Document status: Drafted (initial). Not a peer-reviewed or fully audited monograph.*
