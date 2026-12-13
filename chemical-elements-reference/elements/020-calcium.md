@@ -36,6 +36,8 @@ The final edition will add evaluated ionization energies, electron affinity, exp
 
 [4] Royal Society of Chemistry. *Periodic Table: Calcium*, element-specific overview, classification, block, physical state and general properties. https://periodic-table.rsc.org/element/20/calcium (accessed 2026-11-18).
 
+[5] Chen, J. (2022). “⁴⁸Ca 2β⁻ decay.” *Nuclear Data Sheets* 179, 1 (ENSDF full evaluation; literature cutoff 30 November 2021). Evaluated dataset: https://www.nndc.bnl.gov/ensnds/48/Ti/48ca_2b-_decay.pdf. The adopted ground-state-to-ground-state two-neutrino double-beta half-life is 5.6 × 10¹⁹ y with asymmetric uncertainty +1.4/−1.1 × 10¹⁹ y. See also NNDC Double-Beta Decay Nuclear Data, latest evaluated values dated 2025: https://www.nndc.bnl.gov/bbdecay/ (accessed 2026-12-13).
+
 
 ## Phase I audit: atomic ground state and natural isotopic composition
 
@@ -51,9 +53,9 @@ The final edition will add evaluated ionization energies, electron affinity, exp
 | ⁴³Ca | 0.00135(10) | stable |
 | ⁴⁴Ca | 0.02086(110) | stable |
 | ⁴⁶Ca | 0.00004(3) | stable |
-| ⁴⁸Ca | 0.00187(21) | stable |
+| ⁴⁸Ca | 0.00187(21) | Radioactive; 2νβ⁻β⁻ decay observed [5] |
 
-The isotope values above are representative compositions for normal terrestrial materials as tabulated by CIAAW. Bracketed ranges are natural-variation intervals, not uncertainty intervals for one laboratory sample [2]. A value of 1 indicates a CIAAW representative monoisotopic composition; where a radioactive nuclide is listed, it is explicitly distinguished from stable isotopes.
+The isotope fractions above are representative compositions for normal terrestrial materials as tabulated by CIAAW; they are not a nuclear-stability evaluation [2]. In particular, ⁴⁸Ca is not strictly stable: the ENSDF evaluation reports observed two-neutrino double-beta decay to the ground state of ⁴⁸Ti, with an adopted half-life of 5.6 × 10¹⁹ years (uncertainty +1.4/−1.1 × 10¹⁹ years) [5]. This is an exceptionally long half-life, but it is a measured decay mode and must not be labelled stable. The other nuclides in this table retain the stability labels used in the cited evaluated nuclear records; their complete nuclide dossiers remain outside this limited Phase I check.
 
 **Evidence classification:** first ionization energy and atomic ground term: **EVALUATED** (NIST ASD); standard atomic weight and representative isotopic composition: **EVALUATED** (CIAAW 2024). This Phase I audit does not certify the full monograph. Nuclide masses, decay schemes, half-lives, nuclear levels, electron affinities, radii, thermodynamic functions, physical constants, safety limits, and application claims remain subject to their own source-specific review.
 
