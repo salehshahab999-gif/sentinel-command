@@ -12,7 +12,7 @@
 **Physical state at approximately 298 K and 1 bar:** Solid [4]
 
 ## 1. Atomic and periodic context
-Calcium is element 20. Its ground-state electron configuration, [Ar] 4s², is the conventional starting point for interpreting valence, bonding, and periodic behavior. Transition-metal chemistry is particularly sensitive to oxidation state, coordination environment, ligand field, and phase.
+Calcium is element 20. Its ground-state electron configuration, [Ar] 4s², is the conventional starting point for interpreting valence, bonding, and periodic behavior. Calcium is an alkaline-earth metal whose common oxidation state is +2. Its chemistry is dominated by Ca²⁺ compounds, including oxides, carbonates, sulfates and phosphates [4].
 
 ## 2. Isotopic and nuclear context
 Calcium has multiple stable isotopes. ⁴⁰Ca is the most abundant. Calcium ions are central to biomineralization, muscle contraction, intracellular signaling, and many enzyme systems. Standard atomic weight summarizes naturally occurring material and is not interchangeable with the mass of any individual nuclide. Isotope-specific masses, abundances, and decay data belong in the dedicated nuclear-data tables.
